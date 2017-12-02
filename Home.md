@@ -1,4 +1,4 @@
-Welcome to the Fractal Tree wiki!!
+Welcome to the Fall Tree wiki!!
 
 
 The Fall tree is coded using Turtle Graphics package in R.
@@ -6,7 +6,7 @@ The Fall tree is coded using Turtle Graphics package in R.
 Ref:https://cran.r-project.org/web/packages/TurtleGraphics/vignettes/TurtleGraphics.pdf
 
 
-The smallest component of  design is a  fractal tree.
+The smallest component of the design is a  fractal tree.
 
 
 
